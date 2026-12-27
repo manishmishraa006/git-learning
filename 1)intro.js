@@ -5,6 +5,12 @@ let b=3;
 
 a=b;
 
+
+function sum()
+{
+    
+}
+
 console.log(a+b);
 
 console.log("kaise bataye kyu tujhko chahe");
