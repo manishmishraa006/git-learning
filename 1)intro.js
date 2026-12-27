@@ -6,3 +6,5 @@ let b=3;
 a=b;
 
 console.log(a+b);
+
+console.log("kaise bataye kyu tujhko chahe");
