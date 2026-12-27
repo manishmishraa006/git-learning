@@ -14,3 +14,5 @@ function sum()
 console.log(a+b);
 
 console.log("kaise bataye kyu tujhko chahe");
+
+console.log("tumko chahu khud se zyada");
